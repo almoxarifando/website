@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /index_dev.html
+
+Sitemap: https://almoxarifando.com.br/sitemap.xml

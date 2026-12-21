@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://almoxarifando.com.br/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://almoxarifando.com.br/img/app-visao-geral.png</image:loc>
+      <image:title>Painel Visão Geral do Almoxarifando</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://almoxarifando.com.br/img/hero-warehouse.jpg</image:loc>
+      <image:title>Centro de distribuição e almoxarifado organizado</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://almoxarifando.com.br/img/ambiente-centro-distribuicao.jpg</image:loc>
+      <image:title>Centros de distribuição e depósitos logísticos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://almoxarifando.com.br/img/ambiente-mercado-distribuidora.jpg</image:loc>
+      <image:title>Mercados, farmácias e distribuidoras</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://almoxarifando.com.br/img/ambiente-oficina-fabrica.jpg</image:loc>
+      <image:title>Oficinas, fábricas e salas de manutenção</image:title>
+    </image:image>
+  </url>
+</urlset>
